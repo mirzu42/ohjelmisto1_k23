@@ -1,4 +1,4 @@
-#Tehtävä1 ja 2
+#Tehtävät 1, 2 ja 3
 class Hissi():
     nykyinenKerros = 0
 
@@ -28,9 +28,39 @@ class Hissi():
             print(f"Hissi on nyt kerroksessa {self.nykyinenKerros}")
         return
 
-hissi = Hissi(1, 10)
+class Talo():
 
-hissi.siirry_kerrokseen(10)
-hissi.siirry_kerrokseen(122)
-hissi.siirry_kerrokseen(3)
-hissi.siirry_kerrokseen(1)
+    def __init__(self, alinKerros, ylinkerros, hissienLukumaara):
+        self.hissit = []
+        self.alin = alinKerros
+        self.ylin = ylinkerros
+        self.hissienLukumaara = hissienLukumaara
+        for i in range(hissienLukumaara):
+            h = Hissi(alinKerros, ylinkerros)
+            self.hissit.append(h)
+       # for count, i in enumerate(hissit):
+        #    print(f"Talossa on {count+1} hissiä")
+
+    def getHissit(self):
+        return self.hissienLukumaara
+    def getAlin(self):
+        return self.alin
+    def getYlin(self):
+        return self.ylin
+    def aja_hissia(self, hissinNumero, kerros):
+        return self.hissit[hissinNumero-1].siirry_kerrokseen(kerros)
+    def palohalytys(self):
+        for i in self.hissit:
+            i.siirry_kerrokseen((self.alin))
+
+
+class main():
+    talo = Talo(1, 8, 6)
+    talo.aja_hissia(1, 8)
+    talo.aja_hissia(4, 2)
+    talo.aja_hissia(6, 7)
+    talo.aja_hissia(1, 4)
+    talo.palohalytys()
+
+
+

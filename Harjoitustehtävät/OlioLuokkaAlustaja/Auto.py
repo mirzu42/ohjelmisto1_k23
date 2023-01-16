@@ -37,7 +37,7 @@ while (continueLoop):
     for i in autot:
         i.kiihdyta(random.randint(-10, 15))
         i.kulje(1)
-        if i.getKuljettuMatka() >= 10000:
+        if i.getKuljettuMatka() >= 8000:
             continueLoop = False
             break
         print(i.getKuljettuMatka())
