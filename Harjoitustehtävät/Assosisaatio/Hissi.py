@@ -1,4 +1,4 @@
-#Tehtävä1
+#Tehtävä1 ja 2
 class Hissi():
     nykyinenKerros = 0
 

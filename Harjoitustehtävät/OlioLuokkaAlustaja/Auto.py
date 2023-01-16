@@ -56,7 +56,7 @@ for count, i in enumerate(autot):
 
 
 
-
+#ensimmäisten tehtävien testailua
 """
 audi = Auto("ABC-123", 142)
 print(f"Rekisteri numero on {audi.getRekisteritunnus()}, huippunopeus on {audi.getHuippunopeus()}, nopeus on {audi.getNopeus()} ja kuljettu matka on "
