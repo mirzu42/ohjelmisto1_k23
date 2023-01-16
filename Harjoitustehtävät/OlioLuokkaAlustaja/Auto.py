@@ -47,7 +47,7 @@ while (continueLoop):
 
 for count, i in enumerate(autot):
     print(
-        f"auton {count+1} nopeus on {i.getNopeus()}, kuljettu matka on {i.getKuljettuMatka()}, huippunopeus on {i.getHuippunopeus()} ja "
+        f"auton {count+1} nopeus on {i.getNopeus()} km/h, kuljettu matka on {i.getKuljettuMatka()}km, huippunopeus on {i.getHuippunopeus()} km/h ja "
         f"rekisteritunnus on {i.getRekisteritunnus()}")
 
 
