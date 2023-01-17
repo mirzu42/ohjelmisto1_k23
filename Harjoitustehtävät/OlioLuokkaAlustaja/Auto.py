@@ -53,22 +53,3 @@ for count, i in enumerate(autot):
 
 
 
-
-
-
-#ensimmäisten tehtävien testailua
-"""
-audi = Auto("ABC-123", 142)
-print(f"Rekisteri numero on {audi.getRekisteritunnus()}, huippunopeus on {audi.getHuippunopeus()}, nopeus on {audi.getNopeus()} ja kuljettu matka on "
-      f"{audi.getKuljettuMatka()}")
-audi.kiihdyta(30)
-audi.kiihdyta(70)
-audi.kiihdyta(50)
-print(f"{audi.getNopeus()} km/h")
-audi.kiihdyta(-200)
-print(f"{audi.getNopeus()} km/h")
-
-mersu = Auto("QWE-420", 169)
-mersu.kiihdyta(100)
-mersu.kulje(2.5)
-print(f"Mersu on kulkenut {mersu.getKuljettuMatka()} kilometriä ja sen tämänhetkinen nopeus on {mersu.getNopeus()} km/h")"""
