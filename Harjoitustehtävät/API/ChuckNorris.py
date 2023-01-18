@@ -9,6 +9,7 @@ try:
         print(jsonVastaus["value"])
 
 
+
 except requests.exceptions.RequestException as e:
     print("Jokin meni vikaan")
 
